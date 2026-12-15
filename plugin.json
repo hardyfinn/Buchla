@@ -9,15 +9,19 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/Buchla",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "Buchla259t",
       "name": "Buchla 259t",
-      "description": "Complex oscillator laid out after the Buchla / Tiptop 259t: modulation oscillator, principal oscillator, amplitude / pitch / timbre routes, mod index, phase lock, and a timbre / symmetry / order wave shaper",
-      "tags": ["VCO", "Oscillator", "Waveshaper", "Polyphonic"]
+      "description": "[Synth voice] Complex oscillator laid out after the Buchla / Tiptop 259t: modulation oscillator, principal oscillator, amplitude / pitch / timbre routes, mod index, phase lock, and a timbre / symmetry / order wave shaper",
+      "tags": [
+        "Oscillator",
+        "Hardware clone",
+        "Waveshaper",
+        "Polyphonic"
+      ]
     }
   ]
 }
